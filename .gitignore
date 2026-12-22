@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+
+data/videos/*
+!data/videos/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+.DS_Store
+.idea/
+.vscode/

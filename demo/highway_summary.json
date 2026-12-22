@@ -1,0 +1,287 @@
+{
+  "line_name": "main_line",
+  "line": {
+    "start": [
+      26,
+      504
+    ],
+    "end": [
+      1254,
+      504
+    ]
+  },
+  "total": 24,
+  "directions": {
+    "positive": {
+      "label": "下行",
+      "count": 14
+    },
+    "negative": {
+      "label": "上行",
+      "count": 10
+    }
+  },
+  "by_class": {
+    "car": {
+      "total": 21,
+      "positive": 13,
+      "negative": 8
+    },
+    "truck": {
+      "total": 3,
+      "positive": 1,
+      "negative": 2
+    }
+  },
+  "events": [
+    {
+      "frame_index": 23,
+      "timestamp_sec": 0.767,
+      "track_id": 3,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 886,
+      "y": 504
+    },
+    {
+      "frame_index": 78,
+      "timestamp_sec": 2.6,
+      "track_id": 1,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 391,
+      "y": 504
+    },
+    {
+      "frame_index": 88,
+      "timestamp_sec": 2.933,
+      "track_id": 14,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 780,
+      "y": 504
+    },
+    {
+      "frame_index": 111,
+      "timestamp_sec": 3.7,
+      "track_id": 6,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 355,
+      "y": 504
+    },
+    {
+      "frame_index": 140,
+      "timestamp_sec": 4.667,
+      "track_id": 19,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 889,
+      "y": 504
+    },
+    {
+      "frame_index": 156,
+      "timestamp_sec": 5.2,
+      "track_id": 11,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 361,
+      "y": 504
+    },
+    {
+      "frame_index": 187,
+      "timestamp_sec": 6.233,
+      "track_id": 18,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 466,
+      "y": 504
+    },
+    {
+      "frame_index": 267,
+      "timestamp_sec": 8.9,
+      "track_id": 44,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 761,
+      "y": 504
+    },
+    {
+      "frame_index": 274,
+      "timestamp_sec": 9.133,
+      "track_id": 23,
+      "class_name": "truck",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 361,
+      "y": 504
+    },
+    {
+      "frame_index": 276,
+      "timestamp_sec": 9.2,
+      "track_id": 45,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 774,
+      "y": 504
+    },
+    {
+      "frame_index": 301,
+      "timestamp_sec": 10.033,
+      "track_id": 25,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 481,
+      "y": 504
+    },
+    {
+      "frame_index": 303,
+      "timestamp_sec": 10.1,
+      "track_id": 55,
+      "class_name": "truck",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 780,
+      "y": 504
+    },
+    {
+      "frame_index": 313,
+      "timestamp_sec": 10.433,
+      "track_id": 29,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 365,
+      "y": 504
+    },
+    {
+      "frame_index": 321,
+      "timestamp_sec": 10.7,
+      "track_id": 62,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 771,
+      "y": 504
+    },
+    {
+      "frame_index": 342,
+      "timestamp_sec": 11.4,
+      "track_id": 54,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 354,
+      "y": 504
+    },
+    {
+      "frame_index": 376,
+      "timestamp_sec": 12.533,
+      "track_id": 57,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 363,
+      "y": 504
+    },
+    {
+      "frame_index": 376,
+      "timestamp_sec": 12.533,
+      "track_id": 73,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 772,
+      "y": 504
+    },
+    {
+      "frame_index": 380,
+      "timestamp_sec": 12.667,
+      "track_id": 67,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 487,
+      "y": 504
+    },
+    {
+      "frame_index": 399,
+      "timestamp_sec": 13.3,
+      "track_id": 77,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 490,
+      "y": 504
+    },
+    {
+      "frame_index": 406,
+      "timestamp_sec": 13.533,
+      "track_id": 75,
+      "class_name": "truck",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 880,
+      "y": 504
+    },
+    {
+      "frame_index": 424,
+      "timestamp_sec": 14.133,
+      "track_id": 81,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 473,
+      "y": 504
+    },
+    {
+      "frame_index": 462,
+      "timestamp_sec": 15.4,
+      "track_id": 87,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 379,
+      "y": 504
+    },
+    {
+      "frame_index": 488,
+      "timestamp_sec": 16.267,
+      "track_id": 90,
+      "class_name": "car",
+      "direction": "positive",
+      "direction_label": "下行",
+      "x": 494,
+      "y": 504
+    },
+    {
+      "frame_index": 492,
+      "timestamp_sec": 16.4,
+      "track_id": 101,
+      "class_name": "car",
+      "direction": "negative",
+      "direction_label": "上行",
+      "x": 770,
+      "y": 504
+    }
+  ],
+  "source": "data\\videos\\traffic-test.mp4",
+  "weights": "yolov8n.pt",
+  "frames_processed": 508,
+  "fps": 30.0,
+  "width": 1280,
+  "height": 720,
+  "anchor": "bottom_center",
+  "csv_path": "outputs\\highway_events.csv",
+  "annotated_video": "outputs\\highway_count.mp4"
+}
